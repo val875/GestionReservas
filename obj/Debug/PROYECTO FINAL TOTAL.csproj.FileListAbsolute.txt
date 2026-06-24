@@ -1,0 +1,9 @@
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\PROYECTO FINAL TOTAL.csproj.AssemblyReference.cache
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\RestauranteReservas.FrmCalificaciones.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\RestauranteReservas.Form1.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\RestauranteReservas.FrmGestionReservas.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\RestauranteReservas.FrmReserva.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\PROYECTO_FINAL_TOTAL.Properties.Resources.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\PROYECTO FINAL TOTAL.csproj.GenerateResource.cache
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\PROYECTO FINAL TOTAL.csproj.CoreCompileInputs.cache
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Debug\PROYECTO_FINAL_TOTAL.Form1.resources

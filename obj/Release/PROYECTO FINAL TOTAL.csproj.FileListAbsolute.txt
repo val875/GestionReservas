@@ -1,0 +1,13 @@
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\PROYECTO FINAL TOTAL.csproj.AssemblyReference.cache
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\RestauranteReservas.FrmCalificaciones.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\RestauranteReservas.FrmGestionReservas.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\RestauranteReservas.FrmReserva.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\PROYECTO_FINAL_TOTAL.Properties.Resources.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\PROYECTO FINAL TOTAL.csproj.GenerateResource.cache
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\PROYECTO FINAL TOTAL.csproj.CoreCompileInputs.cache
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\PROYECTO_FINAL_TOTAL.Form1.resources
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\bin\Release\PROYECTO FINAL TOTAL.exe.config
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\bin\Release\PROYECTO FINAL TOTAL.exe
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\bin\Release\PROYECTO FINAL TOTAL.pdb
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\PROYECTO FINAL TOTAL.exe
+C:\Users\vamag\source\repos\PROYECTO FINAL TOTAL\obj\Release\PROYECTO FINAL TOTAL.pdb

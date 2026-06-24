@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|c:\\users\\vamag\\source\\repos\\proyecto final total\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\frmreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|solutionrelative:frmreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\frmgestionreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|solutionrelative:frmgestionreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|c:\\users\\vamag\\source\\repos\\proyecto final total\\frmgestionreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|solutionrelative:frmgestionreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\calificaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|solutionrelative:calificaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|c:\\users\\vamag\\source\\repos\\proyecto final total\\frmreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{07FB49CE-2685-4C0A-ACF9-ED5983A35D57}|PROYECTO FINAL TOTAL.csproj|solutionrelative:frmreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 311,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmReserva.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmReserva.cs",
+              "RelativeDocumentMoniker": "FrmReserva.cs",
+              "ToolTip": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmReserva.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmReserva.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T21:01:13.472Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmGestionReservas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmGestionReservas.cs",
+              "RelativeDocumentMoniker": "FrmGestionReservas.cs",
+              "ToolTip": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmGestionReservas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmGestionReservas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T21:01:11.978Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAzwDcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T20:31:38.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Calificaciones.cs",
+              "DocumentMoniker": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\Calificaciones.cs",
+              "RelativeDocumentMoniker": "Calificaciones.cs",
+              "ToolTip": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\Calificaciones.cs",
+              "RelativeToolTip": "Calificaciones.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAYwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T20:31:31.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmReserva.cs",
+              "DocumentMoniker": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmReserva.cs",
+              "RelativeDocumentMoniker": "FrmReserva.cs",
+              "ToolTip": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmReserva.cs",
+              "RelativeToolTip": "FrmReserva.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T20:31:22.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmGestionReservas.cs",
+              "DocumentMoniker": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmGestionReservas.cs",
+              "RelativeDocumentMoniker": "FrmGestionReservas.cs",
+              "ToolTip": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\FrmGestionReservas.cs",
+              "RelativeToolTip": "FrmGestionReservas.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAAACgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T20:31:16.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vamag\\source\\repos\\PROYECTO FINAL TOTAL\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T20:29:53.185Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
